@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Wihaga Satwika Ghrena</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- 1. PENGATURAN DASAR (RESET) --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f8f8f8; /* Putih sedikit abu agar mata nyaman */
+            color: #111; /* Hitam pekat */
+            font-family: 'Montserrat', sans-serif; /* Font untuk teks bacaan */
+            line-height: 1.8;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+
+        /* --- 2. KONTAINER UTAMA --- */
+        .card-container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 950px;
+            display: grid;
+            grid-template-columns: 1fr 1.3fr; /* Pembagian area: Kiri (Foto), Kanan (Teks) */
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05); /* Bayangan halus agar timbul */
+            overflow: hidden; /* Agar sudut foto mengikuti container */
+        }
+
+        /* --- 3. AREA FOTO (KIRI) --- */
+        .photo-section {
+            position: relative;
+            background-color: #e0e0e0;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .photo-section img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Memastikan foto memenuhi area tanpa gepeng */
+            filter: grayscale(100%) contrast(110%); /* Efek Hitam Putih Klasik */
+            transition: filter 0.6s ease, transform 0.6s ease;
+        }
+
+        /* Efek Interaktif: Saat mouse diarahkan, foto jadi berwarna sedikit */
+        .photo-section:hover img {
+            filter: grayscale(0%) contrast(100%);
+            transform: scale(1.03); /* Zoom in sedikit */
+        }
+
+        /* --- 4. AREA KONTEN TEKS (KANAN) --- */
+        .text-section {
+            padding: 4rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* Tipografi Judul */
+        h1 {
+            font-family: 'Cormorant Garamond', serif; /* Font Klasik */
+            font-size: 2.8rem;
+            font-weight: 600;
+            color: #000;
+            margin-bottom: 0.5rem;
+            line-height: 1.1;
+        }
+
+        /* Sub-judul (Role) */
+        .role {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #666;
+            margin-bottom: 2.5rem;
+            display: inline-block;
+            border-bottom: 1px solid #333;
+            padding-bottom: 5px;
+        }
+
+        /* Paragraf */
+        p {
+            font-size: 0.95rem;
+            color: #444;
+            text-align: justify;
+            margin-bottom: 1.5rem;
+            font-weight: 300;
+        }
+
+        /* Highlight untuk kata penting */
+        strong {
+            font-weight: 500;
+            color: #000;
+        }
+
+        /* --- 5. DATA DETAIL (Bawah) --- */
+        .info-grid {
+            margin-top: 1.5rem;
+            border-top: 1px solid #eee;
+            padding-top: 1.5rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .info-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #888;
+            margin-bottom: 3px;
+        }
+
+        .value {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.1rem;
+            font-style: italic;
+            color: #000;
+        }
+
+        /* --- 6. RESPONSIVE (Untuk Tampilan HP) --- */
+        @media (max-width: 768px) {
+            .card-container {
+                grid-template-columns: 1fr; /* Tumpuk ke bawah */
+                max-width: 400px;
+            }
+
+            .photo-section {
+                height: 400px; /* Tinggi foto di HP */
+            }
+
+            .text-section {
+                padding: 2.5rem 2rem;
+                text-align: center;
+            }
+
+            p {
+                text-align: center; /* Teks rata tengah di HP */
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr; /* Data tumpuk satu kolom */
+                gap: 1.5rem;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+        <div class="photo-section">
+            <img src="IMG_5396.jpg" alt="Potret Wihaga Satwika Ghrena">
+        </div>
+
+        <div class="text-section">
+            <h1>Wihaga Satwika<br>Ghrena</h1>
+            <span class="role">Mahasiswa Teknik Industri Pertanian</span>
+
+            <p>
+                Halo, saya Wihaga. Lahir dan tumbuh di Cirebon membentuk saya menjadi pribadi yang adaptif dan tekun. Saat ini, saya sedang menempuh pendidikan sarjana semester 3 di Departemen Teknik Industri Pertanian, <strong>IPB University</strong>.
+            </p>
+            <p>
+                Saya memiliki ketertarikan mendalam pada bagaimana teknologi dapat mengoptimalkan proses industri agrikultur. Di tengah padatnya aktivitas akademik, saya menyeimbangkan gaya hidup dengan rutin bermain <strong>bulutangkis</strong>—sebuah hobi yang terus melatih fokus, strategi, dan daya juang saya.
+            </p>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label">Nomor Induk (NIM)</span>
+                    <span class="value">F3401241075</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Asal Daerah</span>
+                    <span class="value">Cirebon, Indonesia</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
